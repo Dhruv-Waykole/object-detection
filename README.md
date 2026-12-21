@@ -7,11 +7,17 @@ The testing was done using python in VScode.
 It accepts images and video clips, it draws bounding boxes around the detected objects with a confidence score, and also displays a FPS counter.
 
 Training configuration -
+
 Pretrained Model : yolo26n.pt 
+
 Epochs : 30 
+
 Image Size : 640 x 640 
+
 Batch Size : 32 
+
 Trained Model : best.pt
+
 
 The dataset consists of the following object classes:
 
@@ -22,13 +28,21 @@ The dataset consists of the following object classes:
 1 : Bicycle 
 
 2 : Car 
+
 3 : Motorcycle 
+
 4 : Bus 
+
 5 : Truck 
+
 6 : Traffic Light 
+
 7 : Stop Sign 
+
 8 : Dog 
+
 9 : Cow 
+
 
 Bounding Box Regression :- 
 
