@@ -25,7 +25,7 @@ print("Device:", device)
 
 
 # Select input image or video
-SOURCE = ROOT / "test3.jpg"
+SOURCE = ROOT / "vid.mp4"
 
 # Create output folder
 OUTPUT_DIR = ROOT / "output"
