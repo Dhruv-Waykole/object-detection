@@ -1,0 +1,28 @@
+# Dataset
+dataset/
+dataset_trial/
+dataset.zip
+
+# Training results
+
+
+# Generated predictions
+
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+# Compressed files
+*.zip
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
